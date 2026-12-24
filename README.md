@@ -58,8 +58,4 @@ See [GitHub Actions](docs/ci.md) for platform checks, snapshot evidence, and Win
 
 ## License
 
-MIT — see [LICENSE](LICENSE). TI-84 Evo is a trademark of Texas Instruments; this project is not affiliated with or
-endorsed by Texas Instruments.
-
-MP4 recording uses OpenH264 compiled from source; Cisco's patent licence for OpenH264 applies
-only to Cisco's binaries. Use animated PNG if this matters to you.
+PolyForm Noncommercial 1.0.0 — see [LICENSE](LICENSE). Commercial use requires separate written permission from the copyright holder.

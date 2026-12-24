@@ -58,4 +58,4 @@ See [GitHub Actions](docs/ci.md) for platform checks, snapshot evidence, and Win
 
 ## License
 
-Apache-2.0 License — see [LICENSE](LICENSE). Commercial use requires separate written permission from the copyright holder.
+Apache-2.0 License — see [LICENSE](LICENSE).

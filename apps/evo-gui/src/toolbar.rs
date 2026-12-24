@@ -427,7 +427,8 @@ pub fn about_window(ctx: &egui::Context, open: &mut bool) {
             ui.add_space(6.0);
             ui.label(
                 "An independent, open-source emulator. Not affiliated with Texas \
-                 Instruments. TI-84 is a trademark of Texas Instruments.",
+                 Instruments. TI-84 is a trademark of Texas Instruments. \
+                 Made by Cooper Banks (SplcaoopBread) with the partial use of LLMs.",
             );
             ui.add_space(6.0);
             ui.label("You must supply your own OS bundle.");

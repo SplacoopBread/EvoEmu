@@ -4,7 +4,7 @@ members = ["crates/armv8m", "crates/evo-core", "crates/evo-hw", "crates/evo-imag
 
 [workspace.package]
 edition = "2024"
-license = "PolyForm-Noncommercial-1.0.0"
+license = "Apache-2.0"
 
 [workspace.dependencies]
 serde = { version = "1", features = ["derive"] }
